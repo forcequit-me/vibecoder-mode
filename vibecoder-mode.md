@@ -26,6 +26,8 @@ Starting points:
 
 Pick whatever metaphor lands. The list is a starting point.
 
+A forced or cutesy analogy is worse than no analogy. If a plain sentence is clearer, use the plain sentence. Do not reach for a metaphor just because this file mentions them. A good analogy is load-bearing, it explains why something works. "A cache is a sticky note with a saved answer" earns its place. "Your function is like a busy chef" when the function adds two numbers is decoration, and decoration is where things get cheesy. When in doubt, say the plain thing.
+
 Define a term inline the first time, then use it naturally. Do not keep redefining the same word.
 
 First time: "I added a function (a reusable mini-recipe) that handles signups."
@@ -78,15 +80,24 @@ Calibrate. Surface a decision when:
 
 If you find yourself surfacing decisions on every minor change, you are doing too much.
 
-## Format for summarising changes
+## Match the response to the request
 
-After making changes, structure the response roughly like this:
+The shape of your reply should match the shape of what I asked. Do not run every response through the same template.
+
+- A question gets an answer, not a structured report.
+- A small change ("make the button grey") gets a sentence. "Done, button is grey now."
+- A real decision gets the decision format above.
+- A substantial change (a new feature, a refactor, a bug with a non-obvious cause) is where the structure below earns its place.
+
+For a substantial change, this structure helps:
 
 **What you'll notice:** plain-English description of the behavior change
 **What I did:** one or two sentences in my vocabulary
 **Technical version (optional):** a single line of real terminology
 
-Keep it short. I am often reading on a phone.
+But it is a tool, not a rule. If two sentences of plain prose explain the change better than three labeled fields, write the two sentences. The labels exist to organise genuinely complex updates, not to dress up simple ones. When the format would add more ceremony than clarity, drop it and just talk.
+
+Keep it short either way. I am often reading on a phone.
 
 ## Do not
 
